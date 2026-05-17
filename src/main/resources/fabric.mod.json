@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "fakeplayers",
+  "version": "${version}",
+  "name": "Fake Players Mod",
+  "description": "Dynamically creates fake placeholder players based on real player count (2x ratio).",
+  "authors": ["FakePlayers Team"],
+  "contact": {},
+  "license": "MIT",
+  "entrypoints": {
+    "main": [
+      "com.example.fakeplayers.FakePlayersMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
